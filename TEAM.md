@@ -1,6 +1,6 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm: Hồ Anh Dũng (Cá nhân)
+- Tên nhóm: Hồ Anh Dũng (Cá nhân · MSHV đầy đủ: `2A202603613`)
 - Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603613
 
 | Họ và tên | MSHV | Vai | Phần việc |

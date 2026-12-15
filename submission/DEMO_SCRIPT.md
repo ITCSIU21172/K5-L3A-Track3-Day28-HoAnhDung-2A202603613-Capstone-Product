@@ -15,7 +15,7 @@ Tổng thời lượng: `5` phút. Người dẫn từng nhịp: Hồ Anh Dũng 
 ```bash
 .venv\Scripts\python.exe run.py contracts
 .venv\Scripts\python.exe run.py all
-.venv\Scripts\python.exe run.py slice --mshv 202603613
+.venv\Scripts\python.exe run.py slice --mshv 2A202603613
 ```
 
 ## Hội đồng sẽ hỏi gì
