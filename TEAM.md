@@ -1,11 +1,13 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Hồ Anh Dũng (Cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603613
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Hồ Anh Dũng | 202603613 | P1 | Cá nhân kiêm nhiệm: `starter/contracts.py` (CP1) |
+| Hồ Anh Dũng | 202603613 | P2 | Cá nhân kiêm nhiệm: `starter/full_chain.py`, `starter/compare.py` (CP2, CP4) |
+| Hồ Anh Dũng | 202603613 | P3 | Cá nhân kiêm nhiệm: `starter/attribution.py`, `product/*.py`, `starter/readiness.py`, hồ sơ (CP3–CP6) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
